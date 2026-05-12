@@ -1,0 +1,38 @@
+===== System Inventory Report =====
+Generated on: Mon May 11 21:14:05 EDT 2026
+
+---- Operating System ----
+ProductName:		macOS
+ProductVersion:		26.4.1
+BuildVersion:		25E253
+
+---- Hardware ----
+Hardware:
+
+    Hardware Overview:
+
+      Model Name: MacBook Air
+      Model Identifier: Mac17,3
+      Model Number: MDHH4LL/A
+      Chip: Apple M5
+      Total Number of Cores: 10 (4 Super and 6 Efficiency)
+      Memory: 16 GB
+      System Firmware Version: 18000.101.7
+      OS Loader Version: 18000.101.7
+      Serial Number (system): C200RYQ9GR
+      Hardware UUID: 3762AB56-7475-5EE2-8A81-D338558602DA
+      Provisioning UDID: 00008142-0002286A34D8401C
+      Activation Lock Status: Enabled
+
+
+---- Network ----
+192.168.86.183
+
+---- Disk Usage ----
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    12Gi   255Gi     5%    458k  2.7G    0%   /
+
+---- Logged In Users ----
+amberlewis       console      May  1 19:25 
+amberlewis       ttys000      May 11 21:07 
+
